@@ -43,7 +43,7 @@ En la práctica (especialmente en inferencia bayesiana con distribuciones previa
 Al actualizar solo la componente $i$ desde $x_i^{(t)}$ hacia $x_i^*$ manteniendo fijo $\mathbf{x}_{-i}$, la propuesta es $g(x_i^* \mid x_i^{(t)}, \mathbf{x}_{-i}) = f(x_i^* \mid \mathbf{x}_{-i})$. Sustituyendo en la razón de Metropolis-Hastings:
 
 $$
-R = \frac{f(x_i^*, \mathbf{x}_{-i}) \, f(x_i^{(t)} \mid \mathbf{x}_{-i})}{f(x_i^{(t)}, \mathbf{x}_{-i}) \, f(x_i^* \mid \mathbf{x}_{-i})} = \frac{\big[f(x_i^* \mid \mathbf{x}_{-i}) \, f(\mathbf{x}_{-i})\big] \, f(x_i^{(t)} \mid \mathbf{x}_{-i})}{\big[f(x_i^{(t)} \mid \mathbf{x}_{-i}) \, f(\mathbf{x}_{-i})\big] \, f(x_i^* \mid \mathbf{x}_{-i})} = 1
+R = \frac{f(x_i^* \mid \mathbf{x}_{-i})\, g(x_i^{(t)} \mid x_i^*, \mathbf{x}_{-i})}{f(x_i^{(t)} \mid \mathbf{x}_{-i})\, g(x_i^* \mid x_i^{(t)}, \mathbf{x}_{-i})}
 $$
 
 ---
